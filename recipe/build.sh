@@ -21,10 +21,3 @@ make -j1 VERBOSE=1
 CTEST_OUTPUT_ON_FAILURE=1 ctest
 
 make install
-
-# Rewrite any build-prefix path leaked into the installed CMake targets file.
-tgt="${PREFIX}/lib/cmake/${PKG_NAME}/${PKG_NAME}-targets.cmake"
-if [[ -f "$tgt" ]]; then
-  sed "s|$BUILD_PREFIX|$PREFIX|g" "$tgt" > tmp_file
-  cp tmp_file "$tgt"
-fi
