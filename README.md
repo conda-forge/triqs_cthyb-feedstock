@@ -429,7 +429,6 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
-* [@pgunn](https://github.com/pgunn/)
-* [@thoemi09](https://github.com/thoemi09/)
+* [@parcollet](https://github.com/parcollet/)
 * [@wentzell](https://github.com/wentzell/)
 
